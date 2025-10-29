@@ -10,8 +10,8 @@ class Universe:
 
     def print_aliens(self):
         for alien in self.entities:
-            print(f"Origin: {alien.originPlanet}, Humanoid: {alien.is_humanoid}, age: {alien.age},PhysicalTraits:{alien.physicalTraits}")
-            
+            print(f"Origin: {alien.originPlanet}, Humanoid: {alien.isHumanoid}, age: {alien.age},PhysicalTraits:{alien.physicalTraits}")
+
     
 
 

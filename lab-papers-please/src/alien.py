@@ -1,7 +1,7 @@
 class Alien:
-    def __init__(self,  id:int,  is_humanoid:bool,    originPlanet:str, age:int, physicalTraits:str):
+    def __init__(self,  id:int,  isHumanoid:bool,    originPlanet:str, age:int, physicalTraits:list[str]):
         self.id=id
-        self.is_humanoid=is_humanoid
+        self.isHumanoid=isHumanoid
         self.originPlanet=originPlanet
         self.age=age
         self.physicalTraits=physicalTraits
