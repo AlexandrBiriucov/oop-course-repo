@@ -10,7 +10,16 @@ class Universe:
 
     def print_aliens(self):
         for alien in self.entities:
-            print(f"Origin: {alien.originPlanet}, Humanoid: {alien.isHumanoid}, age: {alien.age},PhysicalTraits:{alien.physicalTraits}")
+            print(f"Id: {alien.id}, Origin:{alien.originPlanet}, Humanoid: {alien.isHumanoid}, age: {alien.age},PhysicalTraits:{alien.physicalTraits}")
+
+    
+
+    def to_dict(self):
+        return {
+            "name": self.name.lower(),  
+            "individuals": [alien.to_dict() for alien in self.entities]
+        }
+
 
     
 

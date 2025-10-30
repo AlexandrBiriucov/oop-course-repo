@@ -1,0 +1,193 @@
+{
+  "name": "marvel",
+  "individuals": [
+    {
+      "id": 15,
+      "isHumanoid": true,
+      "planet": "ASGARD",
+      "age": 3566,
+      "traits": [
+        "BLONDE",
+        "TALL"
+      ]
+    },
+    {
+      "id": 17,
+      "planet": "ASGARD",
+      "age": 3587
+    },
+    {
+      "id": 22,
+      "isHumanoid": true,
+      "planet": "ASGARD",
+      "age": 2705,
+      "traits": [
+        "TALL",
+        "BLONDE"
+      ]
+    },
+    {
+      "id": 45,
+      "isHumanoid": true,
+      "planet": "ASGARD",
+      "age": 3731
+    },
+    {
+      "id": 55,
+      "isHumanoid": true,
+      "planet": "ASGARD",
+      "traits": [
+        "BLONDE",
+        "TALL"
+      ]
+    },
+    {
+      "id": 56,
+      "isHumanoid": true,
+      "planet": "ASGARD",
+      "traits": [
+        "BLONDE"
+      ]
+    },
+    {
+      "id": 57,
+      "planet": "ASGARD",
+      "traits": [
+        "TALL"
+      ]
+    },
+    {
+      "id": 61,
+      "age": 2954,
+      "traits": [
+        "BLONDE",
+        "TALL"
+      ]
+    },
+    {
+      "id": 64,
+      "planet": "ASGARD",
+      "traits": [
+        "BLONDE"
+      ]
+    },
+    {
+      "id": 71,
+      "isHumanoid": true,
+      "age": 3711,
+      "traits": [
+        "BLONDE",
+        "TALL"
+      ]
+    },
+    {
+      "id": 74,
+      "isHumanoid": true,
+      "planet": "ASGARD",
+      "traits": [
+        "BLONDE",
+        "TALL"
+      ]
+    },
+    {
+      "id": 90,
+      "isHumanoid": true,
+      "planet": "ASGARD",
+      "age": 3526,
+      "traits": [
+        "TALL"
+      ]
+    },
+    {
+      "id": 95,
+      "isHumanoid": true,
+      "planet": "ASGARD",
+      "age": 2340,
+      "traits": [
+        "TALL"
+      ]
+    },
+    {
+      "id": 103,
+      "isHumanoid": true,
+      "planet": "ASGARD",
+      "age": 1446
+    },
+    {
+      "id": 106,
+      "planet": "ASGARD",
+      "traits": [
+        "BLONDE"
+      ]
+    },
+    {
+      "id": 112,
+      "isHumanoid": true,
+      "planet": "ASGARD"
+    },
+    {
+      "id": 124,
+      "isHumanoid": true,
+      "planet": "ASGARD",
+      "age": 4869,
+      "traits": [
+        "BLONDE",
+        "TALL"
+      ]
+    },
+    {
+      "id": 140,
+      "isHumanoid": true,
+      "planet": "ASGARD",
+      "age": 4297
+    },
+    {
+      "id": 159,
+      "planet": "ASGARD"
+    },
+    {
+      "id": 160,
+      "isHumanoid": true,
+      "planet": "ASGARD",
+      "age": 1134,
+      "traits": [
+        "TALL",
+        "BLONDE"
+      ]
+    },
+    {
+      "id": 164,
+      "age": 3783,
+      "traits": [
+        "TALL",
+        "BLONDE"
+      ]
+    },
+    {
+      "id": 173,
+      "isHumanoid": true,
+      "planet": "ASGARD",
+      "age": 1732,
+      "traits": [
+        "TALL",
+        "BLONDE"
+      ]
+    },
+    {
+      "id": 176,
+      "isHumanoid": true,
+      "planet": "ASGARD",
+      "age": 289,
+      "traits": [
+        "TALL",
+        "BLONDE"
+      ]
+    },
+    {
+      "id": 194,
+      "isHumanoid": true,
+      "planet": "ASGARD",
+      "age": 1123
+    }
+  ]
+}

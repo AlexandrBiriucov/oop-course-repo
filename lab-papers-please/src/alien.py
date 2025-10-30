@@ -8,3 +8,14 @@ class Alien:
 
 
 
+    def to_dict(self):
+        data = {"id": self.id}
+        if self.isHumanoid is not None:
+            data["isHumanoid"] = self.isHumanoid
+        if self.originPlanet is not None:
+            data["planet"]=self.originPlanet
+        if self.age is not None:
+            data["age"] = self.age
+        if self.physicalTraits:
+            data["traits"] = self.physicalTraits
+        return data
