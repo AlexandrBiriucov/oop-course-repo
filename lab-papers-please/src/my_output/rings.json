@@ -1,0 +1,369 @@
+{
+  "name": "rings",
+  "individuals": [
+    {
+      "id": 0,
+      "planet": "EARTH",
+      "traits": [
+        "POINTY_EARS"
+      ]
+    },
+    {
+      "id": 2,
+      "isHumanoid": true,
+      "planet": "EARTH",
+      "traits": [
+        "BLONDE"
+      ]
+    },
+    {
+      "id": 4,
+      "planet": "EARTH",
+      "age": 17601
+    },
+    {
+      "id": 5,
+      "age": 5955
+    },
+    {
+      "id": 8,
+      "isHumanoid": true,
+      "planet": "EARTH",
+      "age": 12775
+    },
+    {
+      "id": 18,
+      "planet": "EARTH",
+      "age": 10026,
+      "traits": [
+        "POINTY_EARS"
+      ]
+    },
+    {
+      "id": 24,
+      "isHumanoid": true,
+      "age": 12488
+    },
+    {
+      "id": 25,
+      "isHumanoid": true,
+      "planet": "EARTH",
+      "traits": [
+        "SHORT",
+        "BULKY"
+      ]
+    },
+    {
+      "id": 27,
+      "isHumanoid": true,
+      "age": 19272,
+      "traits": [
+        "POINTY_EARS"
+      ]
+    },
+    {
+      "id": 29,
+      "isHumanoid": true,
+      "planet": "EARTH",
+      "age": 10461
+    },
+    {
+      "id": 30,
+      "isHumanoid": true,
+      "planet": "EARTH",
+      "traits": [
+        "POINTY_EARS"
+      ]
+    },
+    {
+      "id": 33,
+      "age": 134,
+      "traits": [
+        "SHORT"
+      ]
+    },
+    {
+      "id": 35,
+      "planet": "EARTH",
+      "age": 184,
+      "traits": [
+        "SHORT",
+        "BULKY"
+      ]
+    },
+    {
+      "id": 43,
+      "isHumanoid": true,
+      "planet": "EARTH",
+      "age": 107,
+      "traits": [
+        "SHORT"
+      ]
+    },
+    {
+      "id": 49,
+      "age": 4,
+      "traits": [
+        "BULKY",
+        "SHORT"
+      ]
+    },
+    {
+      "id": 58,
+      "age": 18934,
+      "traits": [
+        "BLONDE"
+      ]
+    },
+    {
+      "id": 59,
+      "isHumanoid": true,
+      "planet": "EARTH",
+      "age": 118,
+      "traits": [
+        "SHORT"
+      ]
+    },
+    {
+      "id": 62,
+      "planet": "EARTH",
+      "traits": [
+        "POINTY_EARS"
+      ]
+    },
+    {
+      "id": 66,
+      "planet": "EARTH",
+      "traits": [
+        "SHORT"
+      ]
+    },
+    {
+      "id": 70,
+      "isHumanoid": true,
+      "planet": "EARTH",
+      "age": 148,
+      "traits": [
+        "SHORT",
+        "BULKY"
+      ]
+    },
+    {
+      "id": 72,
+      "isHumanoid": true,
+      "planet": "EARTH",
+      "age": 124,
+      "traits": [
+        "BULKY"
+      ]
+    },
+    {
+      "id": 78,
+      "age": 6094
+    },
+    {
+      "id": 81,
+      "isHumanoid": true,
+      "planet": "EARTH",
+      "age": 1112,
+      "traits": [
+        "BLONDE",
+        "POINTY_EARS"
+      ]
+    },
+    {
+      "id": 82,
+      "age": 10791,
+      "traits": [
+        "POINTY_EARS"
+      ]
+    },
+    {
+      "id": 84,
+      "isHumanoid": true,
+      "planet": "EARTH",
+      "traits": [
+        "SHORT",
+        "BULKY"
+      ]
+    },
+    {
+      "id": 93,
+      "planet": "EARTH",
+      "age": 9719
+    },
+    {
+      "id": 96,
+      "planet": "EARTH",
+      "traits": [
+        "BULKY"
+      ]
+    },
+    {
+      "id": 109,
+      "isHumanoid": true,
+      "planet": "EARTH",
+      "age": 23,
+      "traits": [
+        "BULKY",
+        "SHORT"
+      ]
+    },
+    {
+      "id": 110,
+      "planet": "EARTH",
+      "age": 178,
+      "traits": [
+        "SHORT"
+      ]
+    },
+    {
+      "id": 114,
+      "isHumanoid": true,
+      "traits": [
+        "BULKY",
+        "SHORT"
+      ]
+    },
+    {
+      "id": 117,
+      "isHumanoid": true,
+      "planet": "EARTH",
+      "age": 35,
+      "traits": [
+        "BULKY",
+        "SHORT"
+      ]
+    },
+    {
+      "id": 120,
+      "isHumanoid": true,
+      "planet": "EARTH",
+      "traits": [
+        "BULKY"
+      ]
+    },
+    {
+      "id": 123,
+      "planet": "EARTH",
+      "age": 42,
+      "traits": [
+        "BULKY",
+        "SHORT"
+      ]
+    },
+    {
+      "id": 129,
+      "isHumanoid": true,
+      "planet": "EARTH",
+      "age": 6606,
+      "traits": [
+        "BLONDE",
+        "POINTY_EARS"
+      ]
+    },
+    {
+      "id": 134,
+      "isHumanoid": true,
+      "planet": "EARTH",
+      "age": 14388,
+      "traits": [
+        "BLONDE",
+        "POINTY_EARS"
+      ]
+    },
+    {
+      "id": 136,
+      "isHumanoid": true,
+      "age": 10980,
+      "traits": [
+        "POINTY_EARS",
+        "BLONDE"
+      ]
+    },
+    {
+      "id": 137,
+      "isHumanoid": true,
+      "planet": "EARTH",
+      "age": 7128
+    },
+    {
+      "id": 146,
+      "age": 169,
+      "traits": [
+        "SHORT",
+        "BULKY"
+      ]
+    },
+    {
+      "id": 155,
+      "isHumanoid": true,
+      "planet": "EARTH",
+      "age": 18957,
+      "traits": [
+        "POINTY_EARS",
+        "BLONDE"
+      ]
+    },
+    {
+      "id": 163,
+      "isHumanoid": true,
+      "planet": "EARTH",
+      "age": 13035
+    },
+    {
+      "id": 166,
+      "isHumanoid": true,
+      "planet": "EARTH",
+      "age": 14694
+    },
+    {
+      "id": 181,
+      "planet": "EARTH",
+      "traits": [
+        "POINTY_EARS",
+        "BLONDE"
+      ]
+    },
+    {
+      "id": 184,
+      "isHumanoid": true,
+      "age": 64,
+      "traits": [
+        "SHORT"
+      ]
+    },
+    {
+      "id": 187,
+      "planet": "EARTH",
+      "traits": [
+        "BLONDE",
+        "POINTY_EARS"
+      ]
+    },
+    {
+      "id": 190,
+      "age": 4555,
+      "traits": [
+        "BLONDE",
+        "POINTY_EARS"
+      ]
+    },
+    {
+      "id": 192,
+      "isHumanoid": true,
+      "planet": "EARTH",
+      "age": 14463
+    },
+    {
+      "id": 197,
+      "isHumanoid": true,
+      "planet": "EARTH",
+      "age": 13,
+      "traits": [
+        "SHORT",
+        "BULKY"
+      ]
+    }
+  ]
+}
